@@ -1,0 +1,10 @@
+{
+  "name": "node-event-loop",
+  "version": "1.0.0",
+  "description": "Runnable examples of the Node.js event loop, task queues and libuv",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22"
+  }
+}
